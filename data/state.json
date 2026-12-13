@@ -1,0 +1,60 @@
+{
+  "users_db": {
+    "stu_101": {
+      "embedding": [],
+      "consent_biometric": false,
+      "consent_research": true,
+      "profile": {
+        "full_name": "Deepika Shaw",
+        "email": "deepika@example.edu",
+        "city": "Kolkata",
+        "event_eligible": true
+      }
+    }
+  },
+  "audit_logs": [
+    {
+      "action": "ENROLL",
+      "user_id": "stu_101",
+      "research_consent": true
+    },
+    {
+      "action": "VERIFY",
+      "user_id": "stu_101",
+      "decision": "NO_MATCH",
+      "disclosed_keys": []
+    },
+    {
+      "action": "VERIFY",
+      "user_id": "stu_101",
+      "decision": "NO_MATCH",
+      "disclosed_keys": []
+    },
+    {
+      "action": "DELETE_BIOMETRICS",
+      "user_id": "stu_101"
+    },
+    {
+      "action": "ENROLL",
+      "user_id": "stu_101",
+      "research_consent": true
+    },
+    {
+      "action": "VERIFY",
+      "user_id": "stu_101",
+      "decision": "MATCH",
+      "disclosed_keys": [
+        "event_eligible",
+        "city"
+      ]
+    },
+    {
+      "action": "DELETE_BIOMETRICS",
+      "user_id": "stu_101"
+    },
+    {
+      "action": "DELETE_BIOMETRICS",
+      "user_id": "stu_101"
+    }
+  ]
+}
